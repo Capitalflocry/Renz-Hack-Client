@@ -1,17 +1,12 @@
-<img width="1200" height="270" alt="banner" src="https://github.com/user-attachments/assets/4ae3f982-31a3-4ccb-a3db-0a414e70be98" /><div align="center">
+<p align="center">
+  <img src="banner.svg" alt="Renz Launcher" width="100%">
+</p>
 
   
-
-
-
-</div>
-
-
 <a name="readme-section-1"></a>
 
 <div align="center">
 
-## Download Renz Client
 
 </div>
 <p align="center">
@@ -22,21 +17,24 @@
 
 <a name="readme-section-2"></a>
 
-<img src="https://i.imgur.com/KjOFzGu.png">
 
 ## System Requirements
 
- Operating System: Windows 10, Windows 11 (21H2, 22H2, 23H2, 24H2, 25H2, 26H1, 26H2)
+ > Operating System: Windows 10, Windows 11 (21H2, 22H2, 23H2, 24H2, 25H2, 26H1, 26H2)
+
+ > Processors: Intel and AMD
+
+ >  Graphics Cards: Nvidia and AMD
  
- Processors: Intel and AMD
- 
- Graphics Cards: Nvidia and AMD
- 
- Client: Steam
 
 ## Overview
+<img src="https://i.imgur.com/KjOFzGu.png">
 
-A new cheat for Rust—we've combined all the cheats into one. It updates every 2 hours, and the cheat updates automatically without you even noticing. There's a mode for low-spec PCs; while some features are slightly limited, the most important ones—like ESP, aimbot, and loot—are still included.
+> A new cheat for Rust—we've combined all the cheats into one. 
+
+> It updates every 2 hours, and the cheat updates automatically without you even noticing. 
+
+> There's a mode for low-spec PCs; while some features are slightly limited, the most important ones—like ESP, aimbot, and loot—are still included.
 
 <a name="readme-section-4"></a>
 
