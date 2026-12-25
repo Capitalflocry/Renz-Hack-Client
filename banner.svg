@@ -1,0 +1,57 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270">
+      <stop stop-color="#080613"/>
+      <stop offset="1" stop-color="#10091F"/>
+    </linearGradient>
+
+    <linearGradient id="title" x1="210" y1="90" x2="990" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9852FF"/>
+      <stop offset="0.5" stop-color="#B77AFF"/>
+      <stop offset="1" stop-color="#39C9FF"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#51416F" stroke-opacity="0.15" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="270" fill="url(#bg)"/>
+  <rect width="1200" height="270" fill="url(#grid)"/>
+
+  <g stroke="#55417C" stroke-opacity="0.55" stroke-width="1">
+    <path d="M0 65H190L220 95H980L1010 65H1200"/>
+    <path d="M0 235H190L220 205H980L1010 235H1200"/>
+    <path d="M35 85V215" stroke="#9862FF"/>
+    <path d="M1165 85V215" stroke="#39C9FF"/>
+  </g>
+
+  <g fill="#9E80FF" opacity="0.25">
+    <circle cx="150" cy="120" r="2"/>
+    <circle cx="300" cy="210" r="2"/>
+    <circle cx="1050" cy="180" r="3"/>
+    <circle cx="900" cy="65" r="2"/>
+    <circle cx="600" cy="35" r="1.5"/>
+  </g>
+
+  <text
+    x="600"
+    y="150"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="61"
+    font-weight="900"
+    letter-spacing="5"
+    fill="url(#title)"
+    filter="url(#glow)">
+    RENZ RUST EXTERNAL HACK
+  </text>
+</svg>
